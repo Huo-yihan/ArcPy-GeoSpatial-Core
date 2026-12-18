@@ -1,5 +1,7 @@
 # Module 01 · 通用空间统计与面板提取 (`01_general_spatial_stats`)
 
+> 🌐 **Language**: **简体中文** | [**English (`README_EN.md`)**](./README_EN.md)
+
 本模块解决实证研究中最核心的一步：**如何把一张张遥感/气象栅格图（`.tif`）或矢量边界（`.shp`），变成 Stata / R / Python 可以直接回归的面板数据表（`.csv` / `.dbf` / `.dta`）**。
 
 无需打开 ArcGIS 桌面软件逐年手工点击，修改脚本顶部的 `【用户参数配置区】` 即可一键跑完几十年序列。

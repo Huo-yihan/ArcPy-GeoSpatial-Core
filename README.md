@@ -2,6 +2,9 @@
 
 # 🌍 ArcPy-GeoSpatial-Core
 
+**🌐 Language / 语言切换**: **简体中文** | [**English Version (`README_EN.md`)**](./README_EN.md)
+
+
 **把复杂的 GIS 空间分析变成“改三行路径、按一下回车”的经济学与环境科学面板数据流水线**
 
 [![Python](https://img.shields.io/badge/Python-3.9%2B-1e3a5f?logo=python&logoColor=white)](https://www.python.org/)

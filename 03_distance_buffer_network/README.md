@@ -1,5 +1,7 @@
 # Module 03 · 空间距离、缓冲区与网络计算 (`03_distance_buffer_network`)
 
+> 🌐 **Language**: **简体中文** | [**English (`README_EN.md`)**](./README_EN.md)
+
 本模块专为**空间因果识别（Spatial DID / Spatial RDD）、经济地理区位测度与空间计量溢出模型（SAR / SDM / SLX）**打造，解决“到某地有多远”、“周边几公里算处理组/溢出带”、“邻居加权变量怎么算”以及“路网河网密度怎么算”四大核心问题。
 
 ## 脚本速查与典型场景
